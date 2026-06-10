@@ -1,0 +1,12 @@
+# Rick Sanchez Chatbot — Requirements
+# Python 3.9+ compatible
+#
+# ALREADY INSTALLED in the gemini virtual environment:
+#   - requests (API calls)
+#   - rich (terminal UI)
+#   - FreeSimpleGUI (desktop GUI)
+#
+# To install ONLY if missing:
+requests>=2.28.0
+rich>=13.0.0
+FreeSimpleGUI>=5.0.0
