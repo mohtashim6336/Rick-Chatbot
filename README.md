@@ -1,4 +1,4 @@
-# 🧪 Rick Sanchez Chatbot — Final Year Project
+# 🧪 Rick Sanchez Chatbot 
 
 > *"Wubba lubba dub dub! I made a chatbot in like 11 seconds. The hard part was dumbing it down enough for humans to use."* — Rick Sanchez, C-137
 
